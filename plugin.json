@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "quartr",
+  "displayName": "Quartr",
+  "version": "1.0.0",
+  "description": "Earnings call transcripts, reports, slide decks, events and standardized financials from public companies, each linked to the primary source.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Summarize Apple's latest earnings call and link the key quotes",
+    "Compare Nvidia's and AMD's data center revenue over the last four quarters",
+    "Which companies on my watchlist report earnings next week?"
+  ],
+  "author": {
+    "name": "Quartr",
+    "url": "https://quartr.com"
+  },
+  "homepage": "https://mcp.quartr.com/docs",
+  "repository": "https://github.com/Quartr-App/quartr-pro-antigravity-plugin",
+  "keywords": ["finance", "earnings", "transcripts", "filings", "investor-relations", "equity-research"]
+}
